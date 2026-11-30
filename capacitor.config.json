@@ -1,0 +1,6 @@
+{
+  "appId": "com.daftar.business",
+  "appName": "DAFTARI",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
